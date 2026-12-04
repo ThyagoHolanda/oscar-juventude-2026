@@ -113,3 +113,15 @@ input{font:400 16px Barlow,system-ui,sans-serif;background:var(--ink2);color:var
 @media (max-height:560px){#home .logo,#home .secret{display:none}}
 #home .sub{white-space:nowrap}
 @media (min-width:641px){#home .vote{padding-top:max(calc(var(--u)*2.4),20px)}}
+
+/* tela inicial: aparência "com zoom" (cartões e textos maiores em telas grandes) */
+@media (min-width:641px){
+  #home .votes{width:min(max(calc(var(--u)*100),560px),100%)}
+  #home .vote{padding-left:calc(var(--u)*1.9);padding-right:calc(var(--u)*1.9)}
+  #home .vd{font-size:clamp(12px,calc(var(--u)*2),21px)}
+  #home .vgo{font-size:clamp(14px,calc(var(--u)*2.1),23px)}
+  #home .when{font-size:clamp(12px,min(calc(var(--u)*2.3),3.8vw),26px)}
+  #home .count span{font-size:clamp(11px,calc(var(--u)*2.3),26px)}
+  #home .secret{font-size:clamp(11px,calc(var(--u)*2),22px)}
+  #home .links{font-size:clamp(12px,calc(var(--u)*2),21px)}
+}
