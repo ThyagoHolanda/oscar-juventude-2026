@@ -125,3 +125,10 @@ input{font:400 16px Barlow,system-ui,sans-serif;background:var(--ink2);color:var
   #home .secret{font-size:clamp(11px,calc(var(--u)*2),22px)}
   #home .links{font-size:clamp(12px,calc(var(--u)*2),21px)}
 }
+
+[hidden]{display:none!important}
+.closed{width:min(560px,100%);padding:18px 22px;border-radius:20px;border:2px solid var(--red2);background:rgba(163,15,15,.22);text-align:center}
+.closed b{display:block;font-size:clamp(24px,4vw,36px);line-height:1.1;color:var(--yel);margin-bottom:6px}
+.closed span{font-size:clamp(14px,2vw,18px);opacity:.92}
+.vote.off{opacity:.45;filter:grayscale(.85);pointer-events:none}
+.vote.off .vgo{background:var(--dim);color:var(--ink)}

@@ -27,22 +27,26 @@
     <div><b id="s">00</b><span>segundos</span></div>
   </div>
   <p class="when" id="when">Sábado, 5 de dezembro de 2026, às 18h30</p>
-  <div class="vhead script">Vote nas duas etapas</div>
-  <div class="votes">
-    <a class="vote" href="https://forms.gle/iRHBKHoXVZZeQMvC9" target="_blank" rel="noopener">
+  <div class="vhead script" id="vhead">Vote nas duas etapas</div>
+  <div class="votes" id="votes">
+    <a class="vote" id="v1" href="https://forms.gle/iRHBKHoXVZZeQMvC9" target="_blank" rel="noopener">
       <span class="vn">1</span>
       <span class="vb"><span class="vt disp">Categorias do Oscar</span>
         <span class="vd">Destaque do Ano, Coração de Ouro, Fé que Inspira e mais 7 categorias.</span></span>
       <span class="vgo">Votar →</span>
     </a>
-    <a class="vote hot" href="https://docs.google.com/forms/d/e/1FAIpQLSd5J1f0xqFWkYCZEAtvcs3phRji-fL7Ck5fA1cbKCGEMmHq4A/viewform" target="_blank" rel="noopener">
+    <a class="vote hot" id="v2" href="https://docs.google.com/forms/d/e/1FAIpQLSd5J1f0xqFWkYCZEAtvcs3phRji-fL7Ck5fA1cbKCGEMmHq4A/viewform" target="_blank" rel="noopener">
       <span class="vn">2</span>
       <span class="vb"><span class="vt disp">Edição Especial 😂</span>
         <span class="vd">Categorias de zoeira: Mais Engraçado, Maior Dorminhoco, Lanche Infinito e mais 7 para rir.</span></span>
       <span class="vgo">Votar →</span>
     </a>
   </div>
-  <p class="secret">Seu voto é secreto. Vote nas duas etapas para completar o Oscar.</p>
+  <div class="closed" id="vclosed" hidden>
+    <b class="disp">Votação encerrada!</b>
+    <span>Os formulários já foram fechados. Nos vemos na cerimônia para descobrir os vencedores!</span>
+  </div>
+  <p class="secret" id="secret">Seu voto é secreto. Vote nas duas etapas para completar o Oscar.</p>
 </main>
 
 <script src="contagem.js"></script>
